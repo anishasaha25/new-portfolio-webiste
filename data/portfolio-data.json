@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Anisha Saha",
+    "description": "Computer Science undergraduate at VIT Chennai building full-stack AI projects with Java, LangGraph, LangChain, and Next.js."
+  },
+  "personal": {
+    "name": "Anisha Saha",
+    "title": "Computer Science Undergraduate · Software & AI",
+    "location": "Chennai, Tamil Nadu, India",
+    "email": "anishasaha2005@gmail.com",
+    "phone": "+91 7585915309",
+    "rollNumber": "23BCE1541",
+    "degree": "B.Tech Computer Science and Engineering · VIT Chennai · 2027",
+    "badges": ["Full-stack AI", "Generative AI", "Software Engineering", "VIT Chennai"],
+    "social": [
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anishasaha25",
+        "icon": "Linkedin"
+      },
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/anishasaha25",
+        "icon": "Github"
+      },
+      {
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/u/anishasaha/",
+        "icon": "Code"
+      }
+    ]
+  },
+  "about": {
+    "bio": "Computer Science undergraduate at Vellore Institute of Technology with strong foundations in CS fundamentals and Data Structures & Algorithms. Experienced in building full-stack AI projects using Java, LangGraph, LangChain, and Next.js, with exposure to AWS.",
+    "focus": [
+      "Full-stack AI applications with LangGraph, LangChain, and Next.js",
+      "Generative AI, LLMs, RAG systems, and efficient model fine-tuning",
+      "Reliable backend systems, REST APIs, and microservices",
+      "Data Structures & Algorithms and core computer science",
+      "Cloud technologies and AWS"
+    ],
+    "interests": [
+      "Generative AI",
+      "Agentic AI",
+      "Full-stack development",
+      "Distributed systems",
+      "Problem solving"
+    ]
+  },
+  "navigation": [
+    { "label": "Home", "href": "#hero" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "About", "href": "#about" },
+    { "label": "Skills", "href": "#skills" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Credentials", "href": "#credentials" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "experience": [
+    {
+      "title": "Software Engineering Trainee",
+      "company": "Visteon · Remote",
+      "period": "Jan 2026 – Jul 2026",
+      "description": "Guided training in C++, object-oriented programming, and industry-standard software engineering practices.",
+      "achievements": [
+        "Learned C++ and object-oriented principles for clean, efficient, maintainable software.",
+        "Explored the Agile software development life cycle across requirements, coding, testing, debugging, and code reviews."
+      ],
+      "technologies": ["C++", "Object-Oriented Programming", "Agile", "SDLC"]
+    },
+    {
+      "title": "Summer Research Intern, Generative AI",
+      "company": "VIT Chennai",
+      "period": "Jun 2025 – Jul 2025",
+      "description": "Explored Generative AI and large language models, with a focus on context-aware applications and efficient fine-tuning.",
+      "achievements": [
+        "Studied data preprocessing, vector embeddings, and transformer architectures.",
+        "Applied prompt engineering, context engineering, and LangChain to build context-aware LLM applications.",
+        "Built RAG systems and experimented with QLoRA, MixLoRA, and PEFT for efficient model fine-tuning."
+      ],
+      "technologies": ["Generative AI", "LLMs", "LangChain", "RAG", "QLoRA", "MixLoRA", "PEFT"]
+    }
+  ],
+  "credentials": {
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+        "issuer": "Amazon Web Services",
+        "date": ""
+      },
+      {
+        "name": "Microsoft Certified: Azure AI Fundamentals (AI-901)",
+        "issuer": "Microsoft",
+        "date": ""
+      },
+      {
+        "name": "Oracle Cloud Infrastructure Certified Data Science Professional",
+        "issuer": "Oracle",
+        "date": "2025"
+      },
+      {
+        "name": "Generative AI",
+        "issuer": "IBM",
+        "date": ""
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science and Engineering",
+        "institution": "Vellore Institute of Technology, Chennai",
+        "year": "Jun 2023 – 2027 (Expected)",
+        "cgpa": "CGPA: 8.86/10"
+      },
+      {
+        "degree": "12th Grade",
+        "institution": "Saidabad Manindra Chandra Vidyapith, West Bengal",
+        "year": "2023",
+        "cgpa": "88%"
+      },
+      {
+        "degree": "10th Grade",
+        "institution": "Mary Immaculate School, West Bengal",
+        "year": "2021",
+        "cgpa": "94.4%"
+      }
+    ],
+    "achievements": [
+      "Patent published: System for Monitoring of Subject Within a Predetermined Area and Method Thereof.",
+      "Solved 250+ Data Structures & Algorithms problems on LeetCode.",
+      "Selected among the top 200 teams out of 900 at the Amazon HackOn Hackathon.",
+      "VIT Chennai Student Council: Executive Member (2026–present), promoted from Member Secretary (2025–2026); liaison for 500+ students.",
+      "TechnoVIT 2025 Finance Coordinator: managed budgeting, sponsorship, and expenses for an event with 500+ participants."
+    ]
+  },
+  "technicalSkills": {
+    "languages": ["Java", "Python", "C++", "SQL", "TypeScript", "JavaScript"],
+    "backendAndDatabases": ["Spring Boot", "REST APIs", "Microservices", "JWT Authentication", "PostgreSQL", "Kafka"],
+    "development": ["React.js", "Next.js", "React Native", "Tailwind CSS"],
+    "aiAndData": ["PyTorch", "TensorFlow", "Scikit-learn", "LangChain", "LangGraph", "RAG", "Hugging Face", "Pandas", "NumPy", "Matplotlib"],
+    "cloudAndTools": ["AWS (EC2, S3, IAM)", "Git", "GitHub", "CI/CD", "MS Excel"],
+    "csFundamentals": ["Data Structures & Algorithms", "OOP", "Operating Systems", "Computer Networks", "DBMS", "Distributed Systems (Basics)"]
+  }
+}
